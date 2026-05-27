@@ -1,0 +1,464 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="JumpBikes — Экстремальный велоспорт: справочник, гайды, трюки и обзоры. Обучайся, развивайся и катайся на максимум.">
+    <title>JumpBikes — Экстремальный велоспорт</title>
+    <link rel="stylesheet" href="index.css">
+</head>
+
+<body>
+    <!-- HEADER -->
+    <header class="header" id="header">
+        <div class="container header-content">
+            <a href="#home" class="logo" aria-label="JumpBikes — Экстремальный велоспорт">
+                Jump<span>BIKES</span>
+                <!-- Скрытый текст для скринридеров -->
+                <span class="visually-hidden">JumpBikes - Главная страница</span>
+            </a>
+            <button class="mobile-menu-btn" id="mobileMenuBtn" aria-label="Открыть меню навигации">
+                <span></span><span></span><span></span>
+            </button>
+            <nav class="nav" id="nav" aria-label="Главная навигация">
+                <ul class="nav-list">
+                    <li><a href="#home" class="nav-link">Главная</a></li>
+                    <li><a href="#reference" class="nav-link">Справочник</a></li>
+                    <li><a href="#guide" class="nav-link">Гид по выбору</a></li>
+                    <li><a href="#tricks" class="nav-link">Трюки</a></li>
+                    <li><a href="#blog" class="nav-link">Блог</a></li>
+                    <li><a href="#contacts" class="nav-link">Контакты</a></li>
+                </ul>
+            </nav>
+            <button class="btn-subscribe" onclick="scrollToSection('contacts')">ПОДПИСАТЬСЯ</button>
+        </div>
+    </header>
+
+    <!-- MAIN CONTENT WRAPPER -->
+    <main>
+
+        <!-- HERO SECTION -->
+        <section class="hero" id="home">
+            <div class="hero-bg"></div>
+            <div class="container hero-content">
+                <div class="hero-text">
+                    <h1>ВСЁ, ЧТО НУЖНО КАЖДОМУ <span>РАЙДЕРУ</span></h1>
+                    <p>Справочник, гайды, трюки и обзоры. Обучайся, развивайся и катайся на максимум.</p>
+                    <button class="btn-hero" onclick="scrollToSection('reference')">СМОТРЕТЬ СПРАВОЧНИК</button>
+                </div>
+            </div>
+        </section>
+
+        <!-- REFERENCE SECTION -->
+        <section class="section" id="reference">
+            <div class="container">
+                <h2 class="section-title">СПРАВОЧНИК</h2>
+                <div class="grid-4">
+                    <div class="card">
+                        <img src="IMG/Dirt.png" alt="Dirt Jump велосипед фиолетовый">
+                        <h3>Dirt Jump</h3>
+                        <p>Прочные и лёгкие велосипеды для прыжков на трамплинах.</p>
+                        <button class="btn-link" onclick="showMore('Dirt Jump')">Подробнее →</button>
+                    </div>
+                    <div class="card">
+                        <img src="IMG/BMX.png" alt="Dirt Jump велосипед серебристый">
+                        <h3>BMX</h3>
+                        <p>Трюки, фристайл и максимальная манёвренность.</p>
+                        <button class="btn-link" onclick="showMore('BMX')">Подробнее →</button>
+                    </div>
+                    <div class="card">
+                        <img src="IMG/Street.png" alt="BMX велосипед чёрный">
+                        <h3>Street</h3>
+                        <p>Городские трюки и уличный стиль.</p>
+                        <button class="btn-link" onclick="showMore('Street')">Подробнее →</button>
+                    </div>
+                    <div class="card">
+                        <img src="IMG/Park.png" alt="Park велосипед">
+                        <h3>Park</h3>
+                        <p>Для скейт-парков и рамп.</p>
+                        <button class="btn-link" onclick="showMore('Park')">Подробнее →</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- GUIDE SECTION -->
+        <section class="section" id="guide">
+            <div class="container">
+                <h2 class="section-title">ГИД ПО ВЫБОРУ</h2>
+                <div class="guide-grid">
+                    <div class="guide-card">
+                        <img src="IMG/YR.png" alt="Уровень подготовки">
+                        <div class="guide-content">
+                            <h3>01. УРОВЕНЬ</h3>
+                            <p>Определите свой уровень катания: новичок, любитель или профессионал. От этого зависит
+                                выбор рамы, подвески и компонентов.</p>
+                            <button class="btn-link" onclick="showMore('Уровень')">Подробнее →</button>
+                        </div>
+                    </div>
+                    <div class="guide-card">
+                        <img src="IMG/ST.png" alt="Стиль катания">
+                        <div class="guide-content">
+                            <h3>02. СТИЛЬ</h3>
+                            <p>Выберите стиль катания: dirt jump, street, park или BMX. Каждый требует особой геометрии
+                                рамы и характеристик велосипеда.</p>
+                            <button class="btn-link" onclick="showMore('Стиль')">Подробнее →</button>
+                        </div>
+                    </div>
+                    <div class="guide-card">
+                        <img src="IMG/BY.png" alt="Бюджет">
+                        <div class="guide-content">
+                            <h3>03. БЮДЖЕТ</h3>
+                            <p>Определите бюджет: от базовых моделей за 30-40 тыс. руб. до профессиональных за 100+ тыс.
+                                руб. Мы поможем найти оптимальный вариант.</p>
+                            <button class="btn-link" onclick="showMore('Бюджет')">Подробнее →</button>
+                        </div>
+                    </div>
+                    <div class="guide-card">
+                        <img src="IMG/BR.png" alt="Бренды">
+                        <div class="guide-content">
+                            <h3>04. БРЕНД</h3>
+                            <p>Выберите бренд: WeThePeople, GT, Sunday, Kink, Cult и другие. Сравните качество, гарантию
+                                и отзывы райдеров.</p>
+                            <button class="btn-link" onclick="showMore('Бренд')">Подробнее →</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- TRICKS SECTION -->
+        <section class="section" id="tricks">
+            <div class="container">
+                <div class="section-header">
+                    <h2 class="section-title">ТРЮКИ</h2>
+                    <button class="btn-link" onclick="showAllTricks()">СМОТРЕТЬ ВСЕ →</button>
+                </div>
+                <div class="tricks-grid">
+                    <div class="trick-card">
+                        <img src="IMG/Bargrin.png" alt="Bargrin на BMX">
+                        <div class="trick-content">
+                            <span class="tag">БАЗОВЫЕ</span>
+                            <h3>Bargrin на BMX</h3>
+                            <p class="trick-desc">Простой трюк для начинающих: заднее колесо скользит по перилам или
+                                бордюру. Отлично подходит для тренировки баланса и контроля веса.</p>
+                        </div>
+                    </div>
+                    <div class="trick-card">
+                        <img src="IMG/360 Tailwhip.png" alt="360 Tailwhip">
+                        <div class="trick-content">
+                            <span class="tag">СРЕДНИЕ</span>
+                            <h3>360 Tailwhip</h3>
+                            <p class="trick-desc">Вращение рамы на 360° вокруг руля в воздухе. Требует хорошей
+                                координации, уверенного контроля над байком и отточенной работы ног.</p>
+                        </div>
+                    </div>
+                    <div class="trick-card">
+                        <img src="IMG/Backflip.png" alt="Backflip на дёрт-байке">
+                        <div class="trick-content">
+                            <span class="tag">ПРОДВИНУТЫЕ</span>
+                            <h3>Backflip на дёрт-байке</h3>
+                            <p class="trick-desc">Полный переворот назад через голову. Выполняется на грунтовых
+                                трамплинах, требует полной защитной экипировки и месяцев подготовки.</p>
+                        </div>
+                    </div>
+                    <div class="trick-card">
+                        <img src="IMG/Frontflip.png" alt="Frontflip на BMX">
+                        <div class="trick-content">
+                            <span class="tag">ПРО</span>
+                            <h3>Frontflip на BMX</h3>
+                            <p class="trick-desc">Сложнейший элемент: переворот вперёд с полным вращением. Доступен
+                                только опытным райдерам после серьёзной физической и технической подготовки.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- BLOG SECTION -->
+        <section class="section" id="blog">
+            <div class="container">
+                <div class="section-header">
+                    <h2 class="section-title">БЛОГ</h2>
+                    <button class="btn-link" onclick="showAllBlog()">ВСЕ МАТЕРИАЛЫ →</button>
+                </div>
+                <div class="blog-grid-3">
+                    <!-- ГАЙДЫ -->
+                    <div class="blog-category">
+                        <div class="blog-header">ГАЙДЫ</div>
+                        <div class="blog-content">
+                            <h3>ГАЙДЫ</h3>
+                            <p>Пошаговые инструкции для новичков и профи.</p>
+                            <ul class="blog-list">
+                                <li>
+                                    <div class="blog-item-content">
+                                        <span class="blog-item-title">Как выбрать первый велосипед</span>
+                                        <span class="blog-item-date">21.04.2026</span>
+                                    </div>
+                                    <div class="blog-item-desc">Полное руководство по выбору для начинающих</div>
+                                </li>
+                                <li>
+                                    <div class="blog-item-content">
+                                        <span class="blog-item-title">Настройка тормозов за 5 минут</span>
+                                        <span class="blog-item-date">18.04.2026</span>
+                                    </div>
+                                    <div class="blog-item-desc">Быстрая регулировка дисковых тормозов</div>
+                                </li>
+                                <li>
+                                    <div class="blog-item-content">
+                                        <span class="blog-item-title">Базовые элементы безопасности</span>
+                                        <span class="blog-item-date">15.04.2026</span>
+                                    </div>
+                                    <div class="blog-item-desc">Защитная экипировка и правила катания</div>
+                                </li>
+                                <li>
+                                    <div class="blog-item-content">
+                                        <span class="blog-item-title">Техника приземления после прыжка</span>
+                                        <span class="blog-item-date">12.04.2026</span>
+                                    </div>
+                                    <div class="blog-item-desc">Как правильно группироваться и амортизировать</div>
+                                </li>
+                                <li>
+                                    <div class="blog-item-content">
+                                        <span class="blog-item-title">Уход за велосипедом</span>
+                                        <span class="blog-item-date">08.04.2026</span>
+                                    </div>
+                                    <div class="blog-item-desc">Регламент обслуживания и смазки цепи</div>
+                                </li>
+                            </ul>
+                            <button class="btn-link" onclick="showMore('Гайды')">ВСЕ ГАЙДЫ →</button>
+                        </div>
+                    </div>
+                    <!-- ОБЗОРЫ -->
+                    <div class="blog-category">
+                        <div class="blog-header">ОБЗОРЫ</div>
+                        <div class="blog-content">
+                            <h3>ОБЗОРЫ</h3>
+                            <p>Честные мнения о новинках снаряжения.</p>
+                            <ul class="blog-list">
+                                <li>
+                                    <div class="blog-item-content">
+                                        <span class="blog-item-title">Обзор WeThePeople 2024</span>
+                                        <span class="blog-item-date">24.04.2026</span>
+                                    </div>
+                                    <div class="blog-item-desc">Тест новой модели BMX для парка</div>
+                                </li>
+                                <li>
+                                    <div class="blog-item-content">
+                                        <span class="blog-item-title">Топ-5 шлемов для парка</span>
+                                        <span class="blog-item-date">20.04.2026</span>
+                                    </div>
+                                    <div class="blog-item-desc">Сравнение защиты и вентиляции</div>
+                                </li>
+                                <li>
+                                    <div class="blog-item-content">
+                                        <span class="blog-item-title">Сравнение вилок Marzocchi vs Fox</span>
+                                        <span class="blog-item-date">12.04.2026</span>
+                                    </div>
+                                    <div class="blog-item-desc">Какая амортизация лучше для дёрта</div>
+                                </li>
+                                <li>
+                                    <div class="blog-item-content">
+                                        <span class="blog-item-title">Педали для трюков: тест 10 моделей</span>
+                                        <span class="blog-item-date">09.04.2026</span>
+                                    </div>
+                                    <div class="blog-item-desc">Платформенные vs контактные</div>
+                                </li>
+                                <li>
+                                    <div class="blog-item-content">
+                                        <span class="blog-item-title">Покрышки Maxxis для джампинга</span>
+                                        <span class="blog-item-date">05.04.2026</span>
+                                    </div>
+                                    <div class="blog-item-desc">Обзор сцепления и износостойкости</div>
+                                </li>
+                            </ul>
+                            <button class="btn-link" onclick="showMore('Обзоры')">ВСЕ ОБЗОРЫ →</button>
+                        </div>
+                    </div>
+                    <!-- РАЗБОРЫ -->
+                    <div class="blog-category">
+                        <div class="blog-header">РАЗБОРЫ</div>
+                        <div class="blog-content">
+                            <h3>РАЗБОРЫ</h3>
+                            <p>Технические детали, настройка и обслуживание.</p>
+                            <ul class="blog-list">
+                                <li>
+                                    <div class="blog-item-content">
+                                        <span class="blog-item-title">Разбор рамы: хромоль или алюминий?</span>
+                                        <span class="blog-item-date">22.04.2026</span>
+                                    </div>
+                                    <div class="blog-item-desc">Плюсы и минусы материалов рам</div>
+                                </li>
+                                <li>
+                                    <div class="blog-item-content">
+                                        <span class="blog-item-title">Почему скрипит каретка</span>
+                                        <span class="blog-item-date">16.04.2026</span>
+                                    </div>
+                                    <div class="blog-item-desc">Диагностика и устранение проблем</div>
+                                </li>
+                                <li>
+                                    <div class="blog-item-content">
+                                        <span class="blog-item-title">Настройка давления в шинах</span>
+                                        <span class="blog-item-date">10.04.2026</span>
+                                    </div>
+                                    <div class="blog-item-desc">Оптимальное PSI для разных покрытий</div>
+                                </li>
+                                <li>
+                                    <div class="blog-item-content">
+                                        <span class="blog-item-title">Геометрия рамы для дёрта</span>
+                                        <span class="blog-item-date">07.04.2026</span>
+                                    </div>
+                                    <div class="blog-item-desc">Как угол наклона влияет на управляемость</div>
+                                </li>
+                                <li>
+                                    <div class="blog-item-content">
+                                        <span class="blog-item-title">Регулировка амортизатора</span>
+                                        <span class="blog-item-date">03.04.2026</span>
+                                    </div>
+                                    <div class="blog-item-desc">Rebound и compression для прыжков</div>
+                                </li>
+                            </ul>
+                            <button class="btn-link" onclick="showMore('Разборы')">ВСЕ РАЗБОРЫ →</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- CONTACTS SECTION -->
+        <section class="section" id="contacts">
+            <div class="container">
+                <h2 class="section-title">КОНТАКТЫ</h2>
+                <div class="contacts-grid">
+                    <!-- Левая колонка -->
+                    <div class="contacts-main">
+                        <h3>Свяжитесь с нами</h3>
+                        <div class="contact-blocks">
+                            <div class="contact-item-large">
+                                <div class="contact-icon-large">📞</div>
+                                <div class="contact-details">
+                                    <span class="contact-label">Телефон</span>
+                                    <a href="tel:89505149201" class="contact-value">8 (950) 514-92-01</a>
+                                    <span class="contact-note">Ежедневно с 10:00 до 20:00</span>
+                                </div>
+                            </div>
+                            <div class="contact-item-large">
+                                <div class="contact-icon-large">✉️</div>
+                                <div class="contact-details">
+                                    <span class="contact-label">Email</span>
+                                    <a href="mailto:info@jumpbikes.ru" class="contact-value">info@jumpbikes.ru</a>
+                                    <span class="contact-note">Отвечаем в течение 24 часов</span>
+                                </div>
+                            </div>
+                            <div class="contact-item-large">
+                                <div class="contact-icon-large">💬</div>
+                                <div class="contact-details">
+                                    <span class="contact-label">Мы в соцсетях</span>
+                                    <div class="social-links-horizontal">
+                                        <a href="https://vk.com" class="social-link-small" target="_blank"
+                                            rel="noopener noreferrer">ВКонтакте</a>
+                                        <a href="https://rutube.ru" class="social-link-small" target="_blank"
+                                            rel="noopener noreferrer">Rutube</a>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Правая колонка -->
+                    <div class="contacts-info">
+                        <div class="info-block">
+                            <h3>Информация</h3>
+                            <ul class="info-list">
+                                <li><span>Режим работы:</span> Пн-Пт: 10:00 - 20:00</li>
+                                <li><span>Сб-Вс:</span> 11:00 - 18:00</li>
+                                <li><span>Праздники:</span> по договорённости</li>
+                            </ul>
+                        </div>
+
+                        <div class="info-block">
+                            <h3>Быстрые ссылки</h3>
+                            <ul class="info-list-links">
+                                <li><a href="#guide">Гид по выбору велосипеда</a></li>
+                                <li><a href="#reference">Справочник дисциплин</a></li>
+                                <li><a href="#tricks">Обучение трюкам</a></li>
+                                <li><a href="#blog">Блог и обзоры</a></li>
+                            </ul>
+                        </div>
+
+                        <div class="info-block">
+                            <h3>Нужна помощь?</h3>
+                            <p style="color: var(--text-sec); margin-bottom: 15px; font-size: 14px;">
+                                Не знаете, какой велосипед выбрать? Напишите нам — поможем подобрать идеальную модель
+                                под ваш уровень и бюджет!
+                            </p>
+                            <form class="question-form" id="questionForm">
+                                <div class="form-group">
+                                    <input type="text" placeholder="Ваше имя" required>
+                                </div>
+                                <div class="form-group">
+                                    <input type="email" placeholder="Email для ответа" required>
+                                </div>
+                                <div class="form-group">
+                                    <input type="text" placeholder="Тема вопроса" required>
+                                </div>
+                                <button type="submit" class="btn-question">ЗАДАТЬ ВОПРОС</button>
+                            </form>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </main> <!-- /MAIN -->
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <h4>JB JUMPBIKES</h4>
+                    <p style="color: var(--text-sec); font-size: 14px; margin-bottom: 15px;">Прыгай выше. Катайся
+                        смелее.</p>
+                    <p style="color: var(--text-sec); font-size: 13px;">© JumpBikes 2026</p>
+                </div>
+                <div class="footer-col">
+                    <h4>СПРАВОЧНИК</h4>
+                    <ul>
+                        <li><a href="#reference">Dirt Jump</a></li>
+                        <li><a href="#reference">BMX</a></li>
+                        <li><a href="#reference">Street</a></li>
+                        <li><a href="#reference">Park</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>ПОЛЕЗНОЕ</h4>
+                    <ul>
+                        <li><a href="#guide">Гид по выбору</a></li>
+                        <li><a href="#tricks">Обучение</a></li>
+                        <li><a href="#tricks">Трюки</a></li>
+                        <li><a href="#blog">Блог</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>НЕ ПРОПУСКАЙ НОВЫЕ ОБЗОРЫ</h4>
+                    <p style="color: var(--text-sec); font-size: 14px; margin-bottom: 10px;">Подпишись и получай лучшие
+                        материалы первыми.</p>
+                    <form class="subscribe-form" id="subscribeForm">
+                        <input type="email" id="emailInput" placeholder="Ваш email" required>
+                        <button type="submit">OK</button>
+                    </form>
+                </div>
+            </div>
+            <div class="copyright">
+                <p>Политика конфиденциальности | Карта сайта</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="index.js"></script>
+</body>
+
+</html>
